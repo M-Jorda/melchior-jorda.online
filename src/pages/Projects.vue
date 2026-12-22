@@ -2,12 +2,17 @@
   <section>
     <MetaTags :title="$t('projects.title')" :description="$t('projects.description')" keywords="Melchior JORDA, Projects, AI, LLM, École 42" url="/projects" />
 
-    <h1 class="text-xl sm:text-2xl md:text-3xl font-bold text-primary dark:text-accent-50">{{ $t('projects.title') }}</h1>
-    <p class="text-sm sm:text-base text-slate-600 dark:text-accent-200 mt-2 sm:mt-3">{{ $t('projects.description') }}</p>
+    <h1 class="page-title">{{ $t('projects.title') }}</h1>
+    <p class="text-sm sm:text-base text-muted mt-2 sm:mt-3">{{ $t('projects.description') }}</p>
 
-    <ProjectFilter @tab-change="activeTab = $event" />
+    <ProjectFilter :model-value="activeTab" @tab-change="activeTab = $event" />
 
-    <div class="mt-8 grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-4 sm:gap-6">
+    <div v-if="activeTab === '42'" class="sheet mt-8 mr-3 max-w-3xl">
+      <h2 class="text-lg font-bold text-ink">{{ $t('fortyTwo.schoolTitle') }}</h2>
+      <p class="mt-2 text-muted">{{ $t('fortyTwo.schoolExplanation') }}</p>
+    </div>
+
+    <div class="mt-6 border-t-2 border-ink">
       <ProjectCard v-for="project in visibleProjects" :key="project.id" :project="project" />
     </div>
   </section>
@@ -23,7 +28,7 @@ export default {
   name: 'Projects',
   components: { MetaTags, ProjectCard, ProjectFilter },
   data() {
-    return { activeTab: 'ai' }
+    return { activeTab: this.$route.query.tab === '42' ? '42' : 'ai' }
   },
   computed: {
     visibleProjects() {

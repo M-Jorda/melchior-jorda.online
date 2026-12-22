@@ -1,5 +1,5 @@
 <template>
-  <footer class="bg-primary dark:bg-slate-800 text-neutral dark:text-accent-50 py-6 md:py-8 transition-colors duration-300">
+  <footer class="bg-slate-800 text-neutral border-t border-line py-6 md:py-8 transition-colors duration-300">
     <div class="container mx-auto px-4 text-sm text-neutral dark:text-accent-50">
       <!-- Layout responsive: colonne sur mobile, ligne sur desktop -->
       <div class="flex flex-col md:flex-row items-center justify-between gap-4 md:gap-0">

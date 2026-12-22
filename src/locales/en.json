@@ -41,7 +41,8 @@
     "pitch": "I make LLM features reliable: outputs grounded in real data, every cited fact verified, tests against prompt injection.",
     "place": "Málaga, Spain · Available January 2027",
     "see_cv": "View my CV",
-    "skills": "Skills"
+    "skills": "Skills",
+    "headline": "I make AI features you can check."
   },
   "footer": {
     "download_cv": "Download CV",
@@ -409,5 +410,87 @@
   "services": {
     "title": "Freelance services",
     "rates": "Accessible rates · Free quote within 48h"
+  },
+  "demo": {
+    "title": "Incident briefing",
+    "made": "made",
+    "against": "against",
+    "at": "starting at",
+    "see": "See",
+    "logins": "failed logins",
+    "user": "user admin",
+    "checking": "Checking against the database…",
+    "rejected": "{fact} is not in the database. Rejected, retrying once.",
+    "ok": "Verified: {n} of {n} facts found.",
+    "inject": "Inject a false fact",
+    "replay": "Replay the check",
+    "note": "Illustration with made-up data, after how Sentinel works."
+  },
+  "detail": {
+    "back": "All projects",
+    "why": "Why",
+    "how": "How it works",
+    "results": "What was measured",
+    "limits": "Known limits",
+    "shots": "Screens from the demo (sample data)",
+    "code": "Source code",
+    "live": "Live demo",
+    "read": "Read the case study",
+    "projects": {
+      "sentinel": {
+        "why": "A language model can invent facts. In security, a briefing that cites an IP address that does not exist is worse than no briefing.",
+        "how": [
+          "Server logs are parsed and stored in PostgreSQL.",
+          "Detection rules find suspicious activity.",
+          "The model receives only facts from the database, as delimited data.",
+          "Every IP, event ID, count and timestamp it cites is checked against the database.",
+          "A wrong briefing gets one retry with the errors, then it is rejected."
+        ],
+        "results": [
+          "485 tests passing (real PostgreSQL and Redis, mocked LLM).",
+          "Two 3B models on CPU: 2 of 6 briefings verified, 4 rejected by the verifier.",
+          "No invented IP, event ID, count or timestamp reached the user as a fact.",
+          "Prompt injections in SSH usernames and user-agents stayed data."
+        ],
+        "limits": [
+          "Measured on one machine without a GPU, with two small local models only."
+        ]
+      },
+      "hallmark": {
+        "why": "When a model must quote numbers and identifiers faithfully, an invented value is a bug. Hallmark checks outputs with code instead of trusting them.",
+        "how": [
+          "A task is described in YAML with its cases.",
+          "It runs against interchangeable providers: local models, a Python function, Claude or Gemini.",
+          "Code checks judge each output and say why it failed.",
+          "Attack cases carry a prompt injection; defences are measured alone and stacked.",
+          "Paid runs are quoted first and stopped before a spending cap."
+        ],
+        "results": [
+          "On a baseline that corrects nothing, a local 1B model used as judge passed 60 of 60 answers, although 48 still contained all their errors. This is why the judge is never mixed with the code verdict."
+        ],
+        "limits": [
+          "The Claude and Gemini providers were tested on simulated replies only."
+        ]
+      },
+      "nexus": {
+        "why": "I wanted one tool for my own daily life, and a place to learn to ship AI features that work outside a demo.",
+        "how": [
+          "Every screen reads and writes the phone’s database; writes are queued and synced to the API.",
+          "Claude answers first; on quota or outage, Gemini takes over.",
+          "Model output is validated against a schema and code rules before being stored.",
+          "Actions taken by the assistant can be undone; deletions wait for an explicit yes.",
+          "Retrieval thresholds were tuned on measurements."
+        ],
+        "results": [
+          "1,094 API unit and integration tests.",
+          "Similarity floor moved from 0.55 to 0.70 after unrelated notes scored up to 0.64."
+        ],
+        "limits": [
+          "Alpha, designed for one person or a few trusted accounts.",
+          "No automated tests for the mobile interface.",
+          "No scored benchmark of the AI features yet."
+        ]
+      }
+    }
   }
 }

@@ -9,6 +9,9 @@
 }
 
 @layer base {
+	:root { --paper: #fffdfb; --card: #ffffff; --ink: #0f172a; --muted: #475569; --line: #cbd5e1; --tint: #ffe2c7; --link: #b84300; }
+	.dark { --paper: #0f172a; --card: #131d33; --ink: #f8fafc; --muted: #a9b6ca; --line: #334155; --tint: #43270f; --link: #ff9f43; }
+
 	html, body {
 		height: 100%;
 		overflow: hidden;
@@ -18,7 +21,8 @@
 
 	/* Ensure a visible page background as a fallback when utilities are missing */
 	body {
-		background-color: #fff8f3;
+		background-color: var(--paper);
+		color: var(--ink);
 		/* Amélioration du rendu des polices sur mobile */
 		-webkit-font-smoothing: antialiased;
 		-moz-osx-font-smoothing: grayscale;
@@ -66,93 +70,21 @@
 }
 
 @layer components {
-	.btn {
-		@apply px-4 py-2 rounded bg-orange-500 text-white hover:bg-orange-600;
-	}
-	.btn-outline {
-		@apply px-4 py-2 rounded border border-orange-500 text-orange-500 hover:bg-orange-50;
-	}
-	.card {
-		@apply bg-white rounded shadow p-4;
-	}
-	.flag-btn {
-		@apply w-8 h-6 flex items-center justify-center rounded-md ring-0 transition-all duration-200;
-	}
-	.flag-btn:hover {
-		@apply -translate-y-0.5 shadow-lg;
-	}
-	.flag-btn[aria-pressed="true"] {
-		box-shadow: 0 6px 20px rgba(255,122,24,0.25);
-		transform: translateY(-2px) scale(1.02);
-	}
+	.page-title { @apply text-4xl sm:text-5xl font-black tracking-tight leading-[1.05] text-ink; }
+	.section { @apply mt-14 sm:mt-20; }
+	.section-title { @apply text-2xl sm:text-3xl font-bold tracking-tight text-ink pb-3 mb-2 border-b-2 border-ink; }
+	.lead { @apply mt-4 text-lg text-muted max-w-2xl; }
+	.action { @apply inline-block px-6 py-3 border-2 border-ink font-semibold text-ink text-center transition-colors hover:bg-tint; }
+	.action-main { @apply bg-orange-500 border-orange-500 text-slate-800 hover:bg-orange-400; }
+	.action-small { @apply px-4 py-1.5 text-sm; }
+	.row { @apply block w-full text-left py-6 border-b border-line transition-all duration-200 hover:bg-tint hover:px-4; }
+	.sheet { @apply bg-card border border-line rounded p-6 sm:p-8; box-shadow: 12px 12px 0 var(--tint); }
 }
 
-/* Smooth theme transitions */
-@layer utilities {
-	.theme-transition {
-		transition-property: background-color, color, border-color, box-shadow;
-		transition-duration: 300ms;
-		transition-timing-function: ease-in-out;
-	}
-}
+.reveal { opacity: 0; transform: translateY(14px); }
+.reveal-in { opacity: 1; transform: none; transition: opacity .5s ease, transform .5s ease; }
 
-/* Dark-mode overrides (orange-centric) */
-@layer base {
-	.dark body {
-		background-color: #071024; /* deep navy */
-		color: #fff8f3;
-	}
-		.dark .card {
-			background-color: #071428; /* slightly lighter card */
-			color: #fff8f3;
-			box-shadow: 0 8px 24px rgba(2,6,23,0.6);
-		}
-		.dark .btn {
-			background-color: #ff9f43; /* orange-400 */
-			color: #0b1220; /* primary */
-		}
-		.dark .btn-outline {
-			border-color: #ff9f43; /* orange-400 */
-			color: #ffd8b0; /* light orange */
-		}
-}
-
-	/* Smooth transitions on root elements */
-	@layer base {
-		html, body, #app {
-			transition: background-color 300ms ease-in-out, color 300ms ease-in-out, border-color 300ms ease-in-out, box-shadow 300ms ease-in-out;
-		}
-	}
-
-
-/* Corps des articles du blog statique (HTML issu du Markdown, build/blog/) */
-@layer components {
-	.blog-prose { @apply text-base sm:text-lg leading-relaxed text-slate-800 dark:text-accent-50; }
-	.blog-prose > * + * { @apply mt-5; }
-	.blog-prose h2 { @apply mt-10 text-xl sm:text-2xl font-bold text-primary dark:text-accent-50; }
-	.blog-prose h3 { @apply mt-8 text-lg sm:text-xl font-semibold text-primary dark:text-accent-50; }
-	.blog-prose h4, .blog-prose h5, .blog-prose h6 { @apply mt-6 font-semibold; }
-	.blog-prose a { @apply underline decoration-orange-500 dark:decoration-orange-400 decoration-2 underline-offset-4 hover:text-orange-900 dark:hover:text-orange-300 rounded-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-orange-500; }
-	.blog-prose ul { @apply list-disc pl-6 space-y-2; }
-	.blog-prose ol { @apply list-decimal pl-6 space-y-2; }
-	.blog-prose blockquote { @apply border-l-4 border-orange-500 rounded-r-lg bg-orange-500/10 dark:bg-slate-800 px-4 py-3 text-base text-slate-800 dark:text-accent-50; }
-	.blog-prose blockquote > * + * { @apply mt-2; }
-	.blog-prose .blog-details { @apply rounded-lg border border-orange-500/25 dark:border-slate-700 bg-white/60 dark:bg-slate-800/60; }
-	.blog-prose .blog-details + .blog-details { @apply mt-3; }
-	.blog-prose .blog-details > summary { @apply relative block cursor-pointer list-none py-3 pl-10 pr-4 rounded-lg font-medium break-words hover:bg-orange-500/10 focus:outline-none focus-visible:ring-2 focus-visible:ring-orange-500; }
-	.blog-prose .blog-details code { @apply break-words; }
-	.blog-prose .blog-details > summary::-webkit-details-marker { display: none; }
-	.blog-prose .blog-details > summary::before { content: '\25B8'; @apply absolute left-4 top-3 text-orange-700 dark:text-orange-300 transition-transform motion-reduce:transition-none; }
-	.blog-prose .blog-details[open] > summary::before { transform: rotate(90deg); }
-	.blog-prose .blog-details[open] > summary { @apply border-b border-orange-500/20 dark:border-slate-700 rounded-b-none; }
-	.blog-prose .blog-details-body { @apply px-4 pb-4 pt-1 text-base; }
-	.blog-prose .blog-details-body > * + * { @apply mt-4; }
-	.blog-prose .blog-details-body > :first-child { @apply mt-3; }
-	.blog-prose code { @apply px-1.5 py-0.5 rounded bg-accent-100 dark:bg-slate-800 text-[0.9em] font-mono; }
-	.blog-prose pre { @apply p-4 rounded-lg overflow-x-auto bg-primary text-accent-50 text-sm; }
-	.blog-prose pre code { @apply p-0 bg-transparent text-inherit; }
-	.blog-prose img { @apply max-w-full h-auto rounded-lg; }
-	.blog-prose hr { @apply my-10 border-orange-500/30; }
-	.blog-prose table { @apply w-full text-sm border-collapse; }
-	.blog-prose th, .blog-prose td { @apply border border-slate-300 dark:border-slate-700 px-3 py-2 text-left; }
+@media (prefers-reduced-motion: reduce) {
+	*, *::before, *::after { animation-duration: 0s !important; transition-duration: 0s !important; }
+	#app { scroll-behavior: auto; }
 }

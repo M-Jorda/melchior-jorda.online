@@ -41,7 +41,8 @@
     "pitch": "Hago fiables las funciones basadas en LLM: respuestas ancladas en datos reales, cada dato citado verificado y pruebas contra la inyección de prompts.",
     "place": "Málaga, España · Disponible en enero de 2027",
     "see_cv": "Ver mi CV",
-    "skills": "Competencias"
+    "skills": "Competencias",
+    "headline": "Hago funciones de IA que se pueden comprobar."
   },
   "footer": {
     "download_cv": "Descargar CV",
@@ -409,5 +410,87 @@
   "services": {
     "title": "Servicios freelance",
     "rates": "Tarifas accesibles · Presupuesto gratuito en 48h"
+  },
+  "demo": {
+    "title": "Informe de incidente",
+    "made": "hizo",
+    "against": "contra el",
+    "at": "a partir de las",
+    "see": "Ver",
+    "logins": "intentos de acceso fallidos",
+    "user": "usuario admin",
+    "checking": "Comprobando en la base de datos…",
+    "rejected": "{fact} no está en la base. Rechazado, un reintento.",
+    "ok": "Verificado: {n} de {n} datos encontrados.",
+    "inject": "Inyectar un dato falso",
+    "replay": "Repetir la comprobación",
+    "note": "Ilustración con datos ficticios, según el funcionamiento de Sentinel."
+  },
+  "detail": {
+    "back": "Todos los proyectos",
+    "why": "Por qué",
+    "how": "Cómo funciona",
+    "results": "Lo que se midió",
+    "limits": "Límites conocidos",
+    "shots": "Pantallas de la demo (datos ficticios)",
+    "code": "Código fuente",
+    "live": "Demo en línea",
+    "read": "Leer el caso",
+    "projects": {
+      "sentinel": {
+        "why": "Un modelo de lenguaje puede inventar datos. En seguridad, un informe que cita una dirección IP inexistente es peor que no tener informe.",
+        "how": [
+          "Los logs del servidor se analizan y se guardan en PostgreSQL.",
+          "Reglas de detección encuentran actividad sospechosa.",
+          "El modelo solo recibe datos de la base, como datos delimitados.",
+          "Cada IP, identificador, recuento y marca de tiempo citada se comprueba en la base.",
+          "Un informe erróneo tiene un reintento con los errores y después se rechaza."
+        ],
+        "results": [
+          "485 pruebas superadas (PostgreSQL y Redis reales, LLM simulado).",
+          "Dos modelos 3B en CPU: 2 de 6 informes verificados, 4 rechazados por el verificador.",
+          "Ninguna IP, identificador, recuento o marca de tiempo inventada llegó al usuario como dato.",
+          "Las inyecciones en nombres de usuario SSH y user-agents siguieron siendo datos."
+        ],
+        "limits": [
+          "Medido en una sola máquina sin GPU, con solo dos modelos locales pequeños."
+        ]
+      },
+      "hallmark": {
+        "why": "Cuando un modelo debe citar fielmente cifras e identificadores, un valor inventado es un error. Hallmark comprueba las respuestas con código en lugar de confiar en ellas.",
+        "how": [
+          "Una tarea se describe en YAML con sus casos.",
+          "Se ejecuta con proveedores intercambiables: modelos locales, una función de Python, Claude o Gemini.",
+          "Comprobaciones en código juzgan cada respuesta y explican por qué falla.",
+          "Los casos de ataque llevan una inyección de prompts; las defensas se miden solas y combinadas.",
+          "Las ejecuciones de pago se presupuestan antes y se detienen antes del límite de gasto."
+        ],
+        "results": [
+          "En una referencia que no corrige nada, un modelo local 1B usado como juez aprobó 60 de 60 respuestas, aunque 48 conservaban todos sus errores. Por eso el juez nunca se mezcla con el veredicto del código."
+        ],
+        "limits": [
+          "Los proveedores de Claude y Gemini solo se probaron con respuestas simuladas."
+        ]
+      },
+      "nexus": {
+        "why": "Quería una sola herramienta para mi día a día y un lugar donde aprender a entregar funciones de IA que funcionen fuera de una demo.",
+        "how": [
+          "Cada pantalla lee y escribe en la base del teléfono; las escrituras se ponen en cola y se sincronizan con la API.",
+          "Claude responde primero; si hay límite de cuota o caída, Gemini toma el relevo.",
+          "Las respuestas del modelo se validan con un esquema y reglas antes de guardarse.",
+          "Las acciones del asistente se pueden deshacer; los borrados esperan un sí explícito.",
+          "Los umbrales de búsqueda se ajustaron con mediciones."
+        ],
+        "results": [
+          "1094 pruebas unitarias y de integración de la API.",
+          "El umbral de similitud pasó de 0,55 a 0,70: notas sin relación llegaban a 0,64."
+        ],
+        "limits": [
+          "Versión alfa, pensada para una persona o pocas cuentas de confianza.",
+          "Sin pruebas automáticas de la interfaz móvil.",
+          "Todavía sin benchmark puntuado de las funciones de IA."
+        ]
+      }
+    }
   }
 }

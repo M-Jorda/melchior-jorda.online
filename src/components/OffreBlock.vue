@@ -1,6 +1,6 @@
 <template>
   <section class="mt-8 sm:mt-10 md:mt-12" aria-labelledby="offre-block-heading">
-    <h2 id="offre-block-heading" class="text-xl sm:text-2xl md:text-3xl font-semibold text-primary dark:text-accent-50 text-center mb-6 sm:mb-8">
+    <h2 id="offre-block-heading" class="text-xl sm:text-2xl md:text-3xl font-semibold text-ink text-center mb-6 sm:mb-8">
       {{ $t('home.offreBlock.title') }}
     </h2>
 
@@ -9,15 +9,15 @@
         v-for="service in services"
         :key="service.key"
         role="article"
-        class="bg-accent-50 dark:bg-slate-800 rounded-lg p-5 sm:p-6 border border-transparent hover:border-orange-500 dark:hover:border-orange-400 hover:shadow-md transition-all duration-300"
+        class="bg-card border border-line rounded p-5 sm:p-6 border border-transparent hover:border-orange-500 dark:hover:border-orange-400 hover:shadow-md transition-all duration-300"
       >
         <div class="text-orange-500 dark:text-orange-400 mb-3 w-8 h-8">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-8 h-8" v-html="service.iconPath" aria-hidden="true"></svg>
         </div>
-        <h3 class="text-base sm:text-lg font-semibold text-primary dark:text-accent-50 mb-2">
+        <h3 class="text-base sm:text-lg font-semibold text-ink mb-2">
           {{ $t(`home.offreBlock.${service.key}.title`) }}
         </h3>
-        <p class="text-sm text-slate-600 dark:text-accent-200">
+        <p class="text-sm text-muted">
           {{ $t(`home.offreBlock.${service.key}.profiles`) }}
         </p>
       </article>
@@ -26,7 +26,7 @@
     <div class="mt-6 sm:mt-8 text-center">
       <router-link
         to="/contact"
-        class="inline-block px-6 py-3 rounded-lg bg-orange-500 dark:bg-orange-400 text-white dark:text-primary hover:bg-orange-600 dark:hover:bg-orange-500 transition-colors duration-300 font-medium text-sm sm:text-base"
+        class="inline-block px-6 py-3 rounded bg-orange-500 dark:bg-orange-400 text-white dark:text-primary hover:bg-orange-600 dark:hover:bg-orange-500 transition-colors duration-300 font-medium text-sm sm:text-base"
       >
         {{ $t('home.offreBlock.cta') }}
       </router-link>

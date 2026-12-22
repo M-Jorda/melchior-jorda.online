@@ -14,10 +14,10 @@
       </div>
 
       <!-- Error message -->
-      <h1 class="text-3xl sm:text-4xl md:text-5xl font-bold text-primary dark:text-accent-50 mt-6">
+      <h1 class="text-3xl sm:text-4xl md:text-5xl font-bold text-ink mt-6">
         {{ $t('notfound.title') }}
       </h1>
-      <p class="mt-4 sm:mt-6 text-base sm:text-lg text-slate-600 dark:text-accent-200 leading-relaxed">
+      <p class="mt-4 sm:mt-6 text-base sm:text-lg text-muted leading-relaxed">
         {{ $t('notfound.message') }}
       </p>
 
@@ -25,13 +25,13 @@
       <div class="mt-8 sm:mt-10 flex flex-col sm:flex-row justify-center gap-4">
         <router-link
           to="/"
-          class="inline-block px-6 py-3 rounded-lg bg-orange-500 dark:bg-orange-400 text-white dark:text-primary hover:bg-orange-600 dark:hover:bg-orange-500 transition-colors duration-300 font-medium"
+          class="inline-block px-6 py-3 rounded bg-orange-500 dark:bg-orange-400 text-white dark:text-primary hover:bg-orange-600 dark:hover:bg-orange-500 transition-colors duration-300 font-medium"
         >
           {{ $t('notfound.back_home') }}
         </router-link>
         <router-link
           to="/projects"
-          class="inline-block px-6 py-3 rounded-lg border-2 border-orange-500 dark:border-orange-400 text-orange-500 dark:text-orange-300 hover:bg-orange-50 dark:hover:bg-slate-700 transition-colors duration-300 font-medium"
+          class="inline-block px-6 py-3 rounded border-2 border-orange-500 dark:border-orange-400 text-orange-500 dark:text-orange-300 hover:bg-orange-50 dark:hover:bg-slate-700 transition-colors duration-300 font-medium"
         >
           {{ $t('notfound.view_projects') }}
         </router-link>
@@ -39,7 +39,7 @@
 
       <!-- Helpful links -->
       <div class="mt-12 sm:mt-16">
-        <p class="text-sm text-slate-500 dark:text-accent-300 mb-4">
+        <p class="text-sm text-muted mb-4">
           {{ $t('notfound.looking_for') }}
         </p>
         <nav class="flex flex-wrap justify-center gap-4 text-sm" aria-label="Quick links">

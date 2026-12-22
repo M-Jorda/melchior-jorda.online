@@ -44,11 +44,10 @@ export default {
       this.$emit('tab-change', value)
     },
     tabClass(value) {
-      const base = 'px-5 py-2 rounded-full text-sm font-medium transition-colors duration-200 border focus:outline-none focus:ring-2 focus:ring-orange-500'
-      if (value === this.activeTab) {
-        return base + ' bg-orange-500 dark:bg-orange-400 text-white dark:text-primary border-transparent'
-      }
-      return base + ' bg-accent-50 dark:bg-slate-800 text-primary dark:text-accent-100 border-transparent hover:bg-orange-100 dark:hover:bg-slate-700'
+      const base = 'px-4 py-2 text-sm font-semibold border-2 transition-colors duration-200'
+      return value === this.activeTab
+        ? `${base} bg-ink border-ink text-paper`
+        : `${base} border-line text-ink hover:bg-tint`
     },
     handleKeydown(event) {
       if (event.key !== 'ArrowRight' && event.key !== 'ArrowLeft') return

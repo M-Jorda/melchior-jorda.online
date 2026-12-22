@@ -1,5 +1,5 @@
 <template>
-  <div class="bg-accent-50 dark:bg-slate-900 text-slate-900 dark:text-accent-50 font-sans transition-colors duration-300">
+  <div class="bg-paper text-ink font-sans transition-colors duration-300">
     <!-- Skip to content link for accessibility -->
     <a
       href="#main-content"

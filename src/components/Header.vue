@@ -1,7 +1,7 @@
 <template>
   <div>
     <header 
-      class="header-navbar border-b border-white/20 dark:border-slate-700/50 py-4 fixed left-0 right-0 z-40"
+      class="header-navbar border-b border-line py-4 fixed left-0 right-0 z-40"
       :style="headerStyle"
       :class="{ 
         'header-hidden': !showHeader,
@@ -40,7 +40,6 @@
         <ul class="flex gap-1 xl:gap-3 items-center whitespace-nowrap">
           <li><router-link class="nav-link" to="/">{{ $t('nav.home') }}</router-link></li>
           <li><router-link class="nav-link" to="/projects">{{ $t('nav.projects') }}</router-link></li>
-          <li><router-link class="nav-link" to="/42">{{ $t('nav.fortyTwo') }}</router-link></li>
           <li><router-link class="nav-link" to="/about">{{ $t('nav.about') }}</router-link></li>
           <li><router-link class="nav-link" to="/resume">{{ $t('nav.resume') }}</router-link></li>
           <li><router-link class="nav-link" to="/contact">{{ $t('nav.contact') }}</router-link></li>
@@ -208,15 +207,6 @@
             <router-link
               @click="closeMobileMenu"
               class="nav-link-mobile"
-              to="/42"
-            >
-              {{ $t('nav.fortyTwo') }}
-            </router-link>
-          </li>
-          <li>
-            <router-link
-              @click="closeMobileMenu"
-              class="nav-link-mobile"
               to="/about"
             >
               {{ $t('nav.about') }}
@@ -286,7 +276,7 @@ export default {
         }
       } else {
         return {
-          background: `rgba(255, 237, 213, ${baseOpacity})`,
+          background: `rgba(255, 253, 251, ${baseOpacity})`,
           backdropFilter: `blur(${blurAmount}) saturate(180%)`,
           WebkitBackdropFilter: `blur(${blurAmount}) saturate(180%)`
         }
