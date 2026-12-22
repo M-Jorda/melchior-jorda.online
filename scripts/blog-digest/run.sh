@@ -38,6 +38,9 @@ main() {
     echo "⚠ git pull en échec : on continue avec la copie locale"
   fi
 
+  # Les sites clients sont des sous-modules : sans eux, le build s'arrête.
+  git submodule update --init || echo "⚠ sous-modules non mis à jour"
+
   local lock_sum
   lock_sum="$(sha1sum package-lock.json | cut -d' ' -f1)"
   if [ "$(cat "$STATE_DIR/package-lock.sha1" 2>/dev/null)" != "$lock_sum" ]; then
