@@ -1,0 +1,9 @@
+[submodule "public/minata"]
+	path = public/minata
+	url = git@github.com:M-Jorda/Minata.git
+[submodule "public/trixie"]
+	path = public/trixie
+	url = git@github.com:M-Jorda/Trixie.git
+[submodule "public/les-planches"]
+	path = public/les-planches
+	url = git@github.com:M-Jorda/Les-Planches.git

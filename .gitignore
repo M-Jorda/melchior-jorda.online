@@ -38,3 +38,6 @@ Resume/
 
 # Claude Code local settings
 .claude/
+
+# Miss Boat est servi depuis son build, qui doit donc être versionné
+!public/miss-boat/dist/
