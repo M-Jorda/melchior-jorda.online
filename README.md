@@ -1,65 +1,41 @@
-# Melchior JORDA — Portfolio (Vite + Vue 3 + Tailwind)
+# melchior-jorda.online
 
-This repository contains a minimal, SEO-friendly portfolio scaffold built with Vite, Vue 3 and Tailwind CSS. It's optimized for static hosting (Firebase Hosting suggested). The base language is English with simple client-side language switching placeholders for FR/ES.
+Source of my personal website: **[melchior-jorda.online](https://melchior-jorda.online)** — projects, School 42 work,
+résumé and a tech blog.
 
-Features
-- Pages: Home, Projects, About, Resume, Contact, 404
-- Formspree integration for contact form (no backend required)
-- SEO basics: meta description, sitemap.xml, robots.txt, Open Graph placeholders
-- Fast, minimal assets (SVG favicon, responsive layout)
+## Stack
 
-Quick start
+- Vue 3, Vue Router, vue-i18n (English, French, Spanish)
+- Vite and Tailwind CSS
+- Blog built from Markdown files at build time (English and French)
+- EmailJS for the contact form
+- Firebase Hosting
 
-1. Install dependencies
+## The blog pipeline
+
+A script ([`scripts/blog-digest/`](scripts/blog-digest)) turns a daily tech digest received by email into blog posts:
+
+1. it reads the digest over IMAP, read-only;
+2. Claude writes the post in English and French, with no tools and a JSON schema for the output;
+3. code checks the result: links that are neither in the digest nor among my projects are removed, and a post that
+   fails validation twice is not published;
+4. it builds the site, commits the posts, deploys and pushes.
+
+It runs on my own machine as a scheduled task, not in GitHub Actions. Details, in French:
+[scripts/blog-digest/README.md](scripts/blog-digest/README.md).
+
+## Run it locally
+
+Requires Node.js 22.
 
 ```bash
-cd new_website
-npm install
-```
-
-2. Development
-
-```bash
+npm ci
+cp src/config/emailjs.config.example.js src/config/emailjs.config.js   # the contact form needs real values
 npm run dev
 ```
 
-3. Build
-
 ```bash
-npm run build
+npm run build     # production build in dist/
+npm run preview   # serve that build
+npm run lint      # blog build, blog pipeline and header
 ```
-
-4. Deploy to Firebase Hosting
-
-- Install Firebase CLI and login
-```bash
-npm install -g firebase-tools
-firebase login
-firebase init hosting
-firebase deploy --only hosting
-```
-
-SEO recommendations & keywords (2025)
-
-Primary keywords to target for a junior web developer portfolio (adjust per project):
-
-- "junior web developer"
-- "web developer Malaga"
-- "Vue developer"
-- "frontend developer" "JavaScript developer"
-- "performance web" "web accessibility" "a11y"
-- "Tailwind CSS" "responsive web design"
-- "freelance web developer Europe"
-
-Local/geo keywords: "Malaga web developer", "web developer Spain", "remote frontend developer Europe"
-
-Privacy & contact
-- Contact form uses Formspree. Replace {your_form_id} in `src/pages/Contact.vue` with your Formspree form ID.
-- CV placeholder available at `/assets/Melchior-JORDA-CV.pdf` in `public` directory.
-
-Next steps I can take for you
-
-- Produce ready-to-edit projects JSON and example project pages
-- Add i18n using `vue-i18n` and generate language-specific meta tags
-- Integrate GA4 or Matomo (privacy-aware) and add privacy-consent banner
-- Create a GitHub Actions workflow to build and deploy to Firebase automatically
