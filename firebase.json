@@ -4,7 +4,11 @@
     "ignore": ["firebase.json", "**/.*", "**/node_modules/**"],
     "trailingSlash": false,
     "redirects": [
-      { "source": "/blog", "destination": "/blog/en", "type": 301 }
+      { "source": "/blog", "destination": "/blog/en", "type": 301 },
+      { "source": "/assets/Melchior_Jorda_FullStack_EN.pdf", "destination": "/assets/Melchior_Jorda_AI_Engineer_EN.pdf", "type": 301 },
+      { "source": "/assets/Melchior_Jorda_FullStack_FR.pdf", "destination": "/assets/Melchior_Jorda_AI_Engineer_FR.pdf", "type": 301 },
+      { "source": "/assets/Melchior_Jorda_FullStack_ES.pdf", "destination": "/assets/Melchior_Jorda_AI_Engineer_ES.pdf", "type": 301 },
+      { "source": "/assets/Melchior-JORDA-CV.pdf", "destination": "/assets/Melchior_Jorda_AI_Engineer_EN.pdf", "type": 301 }
     ],
     "rewrites": [
       { "source": "/nexus", "destination": "/nexus/index.html" },

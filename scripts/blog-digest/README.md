@@ -100,9 +100,6 @@ déployé sera cassé.
 cp ~/Website/melchior-jorda.online/src/config/emailjs.config.js ~/blog-publisher/src/config/
 ```
 
-Copiez de la même façon le fichier `.env` (`VITE_GA_ID`), pour garder Google
-Analytics.
-
 ### 4. Configuration
 
 ```bash

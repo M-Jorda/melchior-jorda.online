@@ -16,7 +16,7 @@
     </p>
 
     <!-- Contact Links Cards -->
-    <div class="mt-6 sm:mt-8 grid grid-cols-1 md:grid-cols-3 gap-4">
+    <div class="mt-6 sm:mt-8 grid grid-cols-1 md:grid-cols-2 gap-4">
       <!-- LinkedIn Card -->
       <a
         :href="linkedinUrl"
@@ -56,24 +56,6 @@
         </div>
       </a>
 
-      <!-- Phone Card -->
-      <a
-        :href="phoneLink"
-        @click.prevent="revealPhone"
-        class="bg-accent-50 dark:bg-slate-800 p-5 rounded-lg relative group transition-all duration-300 hover:shadow-lg overflow-hidden block cursor-pointer"
-      >
-        <div class="absolute left-0 top-0 bottom-0 w-1 pointer-events-none bg-gradient-to-b from-orange-400 via-orange-300 to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100 dark:from-orange-500 dark:via-orange-400"></div>
-        <div class="flex items-start">
-          <!-- Phone icon -->
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-6 h-6 text-orange-500 dark:text-orange-400 mr-3 flex-shrink-0 transition-transform duration-300 group-hover:scale-110">
-            <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
-          </svg>
-          <div>
-            <h3 class="text-base font-semibold text-primary dark:text-accent-50">{{ $t('contact.phone') }}</h3>
-            <p class="text-sm text-slate-600 dark:text-accent-200 mt-1">{{ displayPhone }}</p>
-          </div>
-        </div>
-      </a>
     </div>
 
     <!-- Formulaire responsive avec max-width adaptative -->
@@ -210,9 +192,6 @@ export default {
       emailPart1: 'jorda.j.fr',
       emailPart2: 'gmail.com',
       emailRevealed: false,
-      // Phone obfuscation
-      phoneParts: ['+34', '6', '14', '31', '58', '55'],
-      phoneRevealed: false,
       // Form data
       formData: {
         name: '',
@@ -237,18 +216,6 @@ export default {
         return `${this.emailPart1}@${this.emailPart2}`
       }
       return this.$t('contact.email_hidden')
-    },
-    phoneLink() {
-      if (this.phoneRevealed) {
-        return `tel:${this.phoneParts.join('')}`
-      }
-      return '#'
-    },
-    displayPhone() {
-      if (this.phoneRevealed) {
-        return `${this.phoneParts[0]} ${this.phoneParts[1]} ${this.phoneParts[2]} ${this.phoneParts[3]} ${this.phoneParts[4]} ${this.phoneParts[5]}`
-      }
-      return this.$t('contact.phone_hidden')
     }
   },
   methods: {
@@ -256,12 +223,6 @@ export default {
       this.emailRevealed = true
       this.$nextTick(() => {
         window.location.href = this.emailLink
-      })
-    },
-    revealPhone() {
-      this.phoneRevealed = true
-      this.$nextTick(() => {
-        window.location.href = this.phoneLink
       })
     },
     async handleSubmit() {
