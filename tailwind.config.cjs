@@ -8,6 +8,13 @@ module.exports = {
   theme: {
     extend: {
       colors: {
+        paper: 'var(--paper)',
+        card: 'var(--card)',
+        ink: 'var(--ink)',
+        muted: 'var(--muted)',
+        line: 'var(--line)',
+        tint: 'var(--tint)',
+        link: 'var(--link)',
         primary: '#0b1220',      // deep neutral for text/background
         slate: {
           600: '#475569',
@@ -35,7 +42,7 @@ module.exports = {
         neutral: '#f8fafc'
       },
       fontFamily: {
-        sans: ['Inter', 'ui-sans-serif', 'system-ui']
+        sans: ['"Schibsted Grotesk Variable"', 'ui-sans-serif', 'system-ui']
       },
       screens: {
         // Breakpoints personnalisés pour un meilleur responsive

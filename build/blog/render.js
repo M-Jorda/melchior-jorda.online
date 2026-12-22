@@ -97,7 +97,7 @@ function head(meta, cssHref) {
 function navItems(lang) {
   const n = UI[lang].nav
   const items = [
-    ['/', n.home], ['/projects', n.projects], ['/42', n.fortyTwo], ['/about', n.about],
+    ['/', n.home], ['/projects', n.projects], ['/about', n.about],
     ['/resume', n.resume], ['/contact', n.contact], [`/blog/${lang}`, n.blog, true]
   ]
   return items.map(([href, label, current]) =>

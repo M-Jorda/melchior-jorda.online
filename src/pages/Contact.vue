@@ -8,10 +8,10 @@
     />
 
     <!-- Titre responsive -->
-    <h1 class="text-xl sm:text-2xl md:text-3xl font-bold text-primary dark:text-accent-50">
+    <h1 class="page-title">
       {{ $t('contact.title') }}
     </h1>
-    <p class="mt-2 sm:mt-3 text-sm sm:text-base text-slate-600 dark:text-accent-200">
+    <p class="mt-2 sm:mt-3 text-sm sm:text-base text-muted">
       {{ $t('contact.subtitle') }}
     </p>
 
@@ -22,17 +22,16 @@
         :href="linkedinUrl"
         target="_blank"
         rel="noopener noreferrer"
-        class="bg-accent-50 dark:bg-slate-800 p-5 rounded-lg relative group transition-all duration-300 hover:shadow-lg overflow-hidden block"
+        class="bg-card border border-line p-5 rounded relative group transition-all duration-300 hover:shadow-lg overflow-hidden block"
       >
-        <div class="absolute left-0 top-0 bottom-0 w-1 pointer-events-none bg-gradient-to-b from-orange-400 via-orange-300 to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100 dark:from-orange-500 dark:via-orange-400"></div>
         <div class="flex items-start">
           <!-- LinkedIn icon -->
           <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-6 h-6 text-orange-500 dark:text-orange-400 mr-3 flex-shrink-0 transition-transform duration-300 group-hover:scale-110">
             <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.79M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
           </svg>
           <div>
-            <h3 class="text-base font-semibold text-primary dark:text-accent-50">LinkedIn</h3>
-            <p class="text-sm text-slate-600 dark:text-accent-200 mt-1">Melchior-jorda</p>
+            <h3 class="text-base font-semibold text-ink">LinkedIn</h3>
+            <p class="text-sm text-muted mt-1">Melchior-jorda</p>
           </div>
         </div>
       </a>
@@ -41,17 +40,16 @@
       <a
         :href="emailLink"
         @click.prevent="revealEmail"
-        class="bg-accent-50 dark:bg-slate-800 p-5 rounded-lg relative group transition-all duration-300 hover:shadow-lg overflow-hidden block cursor-pointer"
+        class="bg-card border border-line p-5 rounded relative group transition-all duration-300 hover:shadow-lg overflow-hidden block cursor-pointer"
       >
-        <div class="absolute left-0 top-0 bottom-0 w-1 pointer-events-none bg-gradient-to-b from-orange-400 via-orange-300 to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100 dark:from-orange-500 dark:via-orange-400"></div>
         <div class="flex items-start">
           <!-- Email icon -->
           <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-6 h-6 text-orange-500 dark:text-orange-400 mr-3 flex-shrink-0 transition-transform duration-300 group-hover:scale-110">
             <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
           </svg>
           <div>
-            <h3 class="text-base font-semibold text-primary dark:text-accent-50">Email</h3>
-            <p class="text-sm text-slate-600 dark:text-accent-200 mt-1">{{ displayEmail }}</p>
+            <h3 class="text-base font-semibold text-ink">Email</h3>
+            <p class="text-sm text-muted mt-1">{{ displayEmail }}</p>
           </div>
         </div>
       </a>
@@ -60,7 +58,7 @@
 
     <!-- Formulaire responsive avec max-width adaptative -->
     <div class="mt-8 sm:mt-10">
-      <h2 class="text-lg sm:text-xl md:text-2xl font-semibold text-primary dark:text-accent-50 mb-4">
+      <h2 class="text-lg sm:text-xl md:text-2xl font-semibold text-ink mb-4">
         {{ $t('contact.form_title') }}
       </h2>
       <form @submit.prevent="handleSubmit" class="w-full">
@@ -68,7 +66,7 @@
           <!-- Left Column: Name and Email -->
           <div class="space-y-3 sm:space-y-4">
             <label class="block" for="contact-name">
-              <span class="text-xs sm:text-sm font-medium text-primary dark:text-accent-50">
+              <span class="text-xs sm:text-sm font-medium text-ink">
                 {{ $t('contact.form.name') }}
               </span>
               <input
@@ -77,13 +75,13 @@
                 name="name"
                 :placeholder="$t('contact.form.name_placeholder')"
                 :disabled="formState === 'submitting'"
-                class="block w-full border border-slate-300 dark:border-slate-600 rounded-lg p-2.5 sm:p-3 mt-1 text-sm sm:text-base bg-white dark:bg-slate-700 text-primary dark:text-accent-50 transition-colors duration-300 focus:border-orange-500 dark:focus:border-orange-400 focus:ring-2 focus:ring-orange-500 dark:focus:ring-orange-400 focus:outline-none disabled:opacity-50 disabled:cursor-not-allowed"
+                class="block w-full border border-slate-300 dark:border-slate-600 rounded p-2.5 sm:p-3 mt-1 text-sm sm:text-base bg-white dark:bg-slate-700 text-ink transition-colors duration-300 focus:border-orange-500 dark:focus:border-orange-400 focus:ring-2 focus:ring-orange-500 dark:focus:ring-orange-400 focus:outline-none disabled:opacity-50 disabled:cursor-not-allowed"
                 required
               />
             </label>
 
             <label class="block" for="contact-email">
-              <span class="text-xs sm:text-sm font-medium text-primary dark:text-accent-50">
+              <span class="text-xs sm:text-sm font-medium text-ink">
                 {{ $t('contact.form.email') }}
               </span>
               <input
@@ -93,7 +91,7 @@
                 type="email"
                 :placeholder="$t('contact.form.email_placeholder')"
                 :disabled="formState === 'submitting'"
-                class="block w-full border border-slate-300 dark:border-slate-600 rounded-lg p-2.5 sm:p-3 mt-1 text-sm sm:text-base bg-white dark:bg-slate-700 text-primary dark:text-accent-50 transition-colors duration-300 focus:border-orange-500 dark:focus:border-orange-400 focus:ring-2 focus:ring-orange-500 dark:focus:ring-orange-400 focus:outline-none disabled:opacity-50 disabled:cursor-not-allowed"
+                class="block w-full border border-slate-300 dark:border-slate-600 rounded p-2.5 sm:p-3 mt-1 text-sm sm:text-base bg-white dark:bg-slate-700 text-ink transition-colors duration-300 focus:border-orange-500 dark:focus:border-orange-400 focus:ring-2 focus:ring-orange-500 dark:focus:ring-orange-400 focus:outline-none disabled:opacity-50 disabled:cursor-not-allowed"
                 required
               />
             </label>
@@ -102,7 +100,7 @@
           <!-- Right Column: Message -->
           <div class="flex flex-col h-full">
             <label class="block flex-1 flex flex-col" for="contact-message">
-              <span class="text-xs sm:text-sm font-medium text-primary dark:text-accent-50">
+              <span class="text-xs sm:text-sm font-medium text-ink">
                 {{ $t('contact.form.message') }}
               </span>
               <textarea
@@ -111,7 +109,7 @@
                 name="message"
                 :placeholder="$t('contact.form.message_placeholder')"
                 :disabled="formState === 'submitting'"
-                class="block w-full border border-slate-300 dark:border-slate-600 rounded-lg p-2.5 sm:p-3 mt-1 text-sm sm:text-base bg-white dark:bg-slate-700 text-primary dark:text-accent-50 transition-colors duration-300 focus:border-orange-500 dark:focus:border-orange-400 focus:ring-2 focus:ring-orange-500 dark:focus:ring-orange-400 focus:outline-none resize-none flex-1 disabled:opacity-50 disabled:cursor-not-allowed"
+                class="block w-full border border-slate-300 dark:border-slate-600 rounded p-2.5 sm:p-3 mt-1 text-sm sm:text-base bg-white dark:bg-slate-700 text-ink transition-colors duration-300 focus:border-orange-500 dark:focus:border-orange-400 focus:ring-2 focus:ring-orange-500 dark:focus:ring-orange-400 focus:outline-none resize-none flex-1 disabled:opacity-50 disabled:cursor-not-allowed"
                 required
               ></textarea>
             </label>
@@ -134,7 +132,7 @@
         </p>
 
         <button
-          class="mt-4 sm:mt-5 w-full md:w-auto px-6 sm:px-8 py-2.5 sm:py-3 text-sm sm:text-base bg-orange-500 dark:bg-orange-400 text-white dark:text-primary rounded-lg hover:bg-orange-600 dark:hover:bg-orange-500 transition-colors duration-300 font-medium disabled:opacity-60 disabled:cursor-not-allowed focus:outline-none focus:ring-2 focus:ring-orange-500 dark:focus:ring-orange-400 flex items-center gap-2"
+          class="mt-4 sm:mt-5 w-full md:w-auto px-6 sm:px-8 py-2.5 sm:py-3 text-sm sm:text-base bg-orange-500 dark:bg-orange-400 text-white dark:text-primary rounded hover:bg-orange-600 dark:hover:bg-orange-500 transition-colors duration-300 font-medium disabled:opacity-60 disabled:cursor-not-allowed focus:outline-none focus:ring-2 focus:ring-orange-500 dark:focus:ring-orange-400 flex items-center gap-2"
           type="submit"
           :disabled="formState === 'submitting'"
         >
@@ -150,7 +148,7 @@
       <div aria-live="polite" aria-atomic="true" class="mt-4">
 
         <!-- État SUCCESS -->
-        <div v-if="formState === 'success'" class="flex items-center gap-3 p-4 rounded-lg bg-green-50 dark:bg-green-900/20 border border-green-200 dark:border-green-800">
+        <div v-if="formState === 'success'" class="flex items-center gap-3 p-4 rounded bg-green-50 dark:bg-green-900/20 border border-green-200 dark:border-green-800">
           <svg class="w-6 h-6 text-green-500 dark:text-green-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
           </svg>
@@ -158,7 +156,7 @@
         </div>
 
         <!-- État ERROR -->
-        <div v-else-if="formState === 'error'" class="flex items-start gap-3 p-4 rounded-lg bg-orange-50 dark:bg-orange-900/20 border border-orange-200 dark:border-orange-800">
+        <div v-else-if="formState === 'error'" class="flex items-start gap-3 p-4 rounded bg-orange-50 dark:bg-orange-900/20 border border-orange-200 dark:border-orange-800">
           <svg class="w-6 h-6 text-orange-500 dark:text-orange-400 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/>
           </svg>

@@ -129,5 +129,7 @@ export const STATIC_PAGES = [
   { path: '/contact', lastmod: '2025-10-08', changefreq: 'monthly', priority: '0.8' },
   { path: '/projects', lastmod: '2025-10-08', changefreq: 'weekly', priority: '0.85' },
   { path: '/services', lastmod: '2026-12-22', changefreq: 'monthly', priority: '0.4' },
-  { path: '/42', lastmod: '2026-03-15', changefreq: 'monthly', priority: '0.85' }
+  { path: '/projects/sentinel', lastmod: '2026-12-22', changefreq: 'monthly', priority: '0.8' },
+  { path: '/projects/hallmark', lastmod: '2026-12-22', changefreq: 'monthly', priority: '0.8' },
+  { path: '/projects/nexus', lastmod: '2026-12-22', changefreq: 'monthly', priority: '0.8' },
 ]

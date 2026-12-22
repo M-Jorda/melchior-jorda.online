@@ -20,7 +20,7 @@
           <!-- Close button -->
           <button
             @click="$emit('close')"
-            class="absolute top-4 right-4 text-slate-400 hover:text-slate-600 dark:text-accent-200 dark:hover:text-accent-50 focus:outline-none focus:ring-2 focus:ring-orange-500 rounded"
+            class="absolute top-4 right-4 text-slate-400 hover:text-muted dark:hover:text-accent-50 focus:outline-none focus:ring-2 focus:ring-orange-500 rounded"
             aria-label="Fermer"
           >
             <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -33,7 +33,7 @@
             v-if="project.thumbnail"
             :src="project.thumbnail"
             :alt="imageAlt"
-            class="w-full h-48 object-cover rounded-lg mb-4"
+            class="w-full h-48 object-cover rounded mb-4"
             loading="lazy"
           />
 
@@ -46,14 +46,14 @@
           </span>
 
           <!-- Title -->
-          <h2 class="text-xl font-bold text-primary dark:text-accent-50 mt-1 pr-6">
+          <h2 class="text-xl font-bold text-ink mt-1 pr-6">
             {{ projectTitle }}
           </h2>
 
           <!-- Description / Client context -->
           <p
             v-if="clientContext || projectDescription"
-            class="text-sm text-slate-600 dark:text-accent-200 mt-3"
+            class="text-sm text-muted mt-3"
           >
             {{ clientContext || projectDescription }}
           </p>
@@ -84,7 +84,7 @@
             <span
               v-for="tech in project.technologies"
               :key="tech"
-              class="text-xs px-2 py-1 bg-primary/10 dark:bg-accent-100/10 text-primary dark:text-accent-100 rounded"
+              class="text-xs px-2 py-1 bg-primary/10 dark:bg-accent-100/10 text-ink rounded"
             >
               {{ tech }}
             </span>
@@ -108,7 +108,7 @@
               target="_blank"
               rel="noopener noreferrer"
               :aria-label="'GitHub – ' + projectTitle"
-              class="text-sm px-4 py-2 border border-primary dark:border-accent-100 text-primary dark:text-accent-100 rounded hover:bg-primary/10 dark:hover:bg-accent-100/10 transition-colors focus:outline-none focus:ring-2 focus:ring-orange-500"
+              class="text-sm px-4 py-2 border border-primary dark:border-accent-100 text-ink rounded hover:bg-primary/10 dark:hover:bg-accent-100/10 transition-colors focus:outline-none focus:ring-2 focus:ring-orange-500"
             >
               GitHub
             </a>
