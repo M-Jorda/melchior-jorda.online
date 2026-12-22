@@ -1,7 +1,7 @@
 <template>
   <div
     role="tablist"
-    class="mt-6 flex gap-2"
+    class="mt-6 flex flex-wrap gap-2"
     @keydown="handleKeydown"
   >
     <button
@@ -24,15 +24,17 @@ export default {
   props: {
     modelValue: {
       type: String,
-      default: 'client'
+      default: 'ai'
     }
   },
   data() {
     return {
       activeTab: this.modelValue,
       tabs: [
-        { value: 'client', labelKey: 'projects.filter.clients' },
-        { value: '42',     labelKey: 'projects.filter.projets42' }
+        { value: 'ai',     labelKey: 'projects.filter.ai' },
+        { value: '42',     labelKey: 'projects.filter.projets42' },
+        { value: 'other',  labelKey: 'projects.filter.other' },
+        { value: 'client', labelKey: 'projects.filter.clients' }
       ]
     }
   },
@@ -44,12 +46,7 @@ export default {
     tabClass(value) {
       const base = 'px-5 py-2 rounded-full text-sm font-medium transition-colors duration-200 border focus:outline-none focus:ring-2 focus:ring-orange-500'
       if (value === this.activeTab) {
-        if (value === 'client') {
-          return base + ' bg-orange-500 dark:bg-orange-400 text-white dark:text-primary border-transparent'
-        }
-        if (value === '42') {
-          return base + ' bg-indigo-600/20 text-indigo-700 dark:text-indigo-400 border-indigo-500/40'
-        }
+        return base + ' bg-orange-500 dark:bg-orange-400 text-white dark:text-primary border-transparent'
       }
       return base + ' bg-accent-50 dark:bg-slate-800 text-primary dark:text-accent-100 border-transparent hover:bg-orange-100 dark:hover:bg-slate-700'
     },

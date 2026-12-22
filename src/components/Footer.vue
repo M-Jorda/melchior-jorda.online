@@ -8,6 +8,9 @@
         
         <!-- Liens -->
         <nav class="flex flex-col sm:flex-row gap-3 sm:gap-4 items-center text-center" aria-label="Footer links">
+          <router-link to="/services" class="text-orange-200 dark:text-orange-400 hover:text-orange-300 transition-colors duration-300">
+            {{ $t('nav.services') }}
+          </router-link>
           <a
             :href="linkedin"
             target="_blank"
@@ -49,6 +52,8 @@
 </template>
 
 <script>
+import { cvFilename, cvPath } from '@/config/cv'
+
 export default {
   data() {
     return {
@@ -62,14 +67,10 @@ export default {
   },
   computed: {
     cvPath() {
-      const map = { fr: 'FR', en: 'EN', es: 'ES' }
-      const code = map[this.$i18n.locale] || 'EN'
-      return `/assets/Melchior_Jorda_FullStack_${code}.pdf`
+      return cvPath(this.$i18n.locale)
     },
     cvFilename() {
-      const map = { fr: 'FR', en: 'EN', es: 'ES' }
-      const code = map[this.$i18n.locale] || 'EN'
-      return `Melchior_Jorda_FullStack_${code}.pdf`
+      return cvFilename(this.$i18n.locale)
     },
     mailtoObfuscated() {
       return `mailto:${this.mailUser}@${this.mailHost}`

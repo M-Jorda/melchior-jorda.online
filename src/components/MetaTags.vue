@@ -8,11 +8,11 @@ export default {
   props: {
     title: { 
       type: String, 
-      default: 'Melchior JORDA — Junior Web & Software Developer | Portfolio' 
+      default: 'Melchior JORDA — Junior AI Engineer | Portfolio' 
     },
     description: { 
       type: String, 
-      default: 'Junior Web & Software Developer based in Málaga, Spain. Specialized in Vue.js, JavaScript, C, and modern web technologies. École 42 student.' 
+      default: 'Junior AI Engineer based in Málaga, Spain. Specialized in Vue.js, JavaScript, C, and modern web technologies. École 42 student.' 
     },
     keywords: {
       type: String,
@@ -20,7 +20,7 @@ export default {
     },
     image: {
       type: String,
-      default: 'https://melchior-jorda.online/favicon.png'
+      default: 'https://melchior-jorda.online/og-image.png'
     },
     url: {
       type: String,
@@ -121,7 +121,7 @@ export default {
         "author": {
           "@type": "Person",
           "name": "Melchior JORDA",
-          "jobTitle": "Junior Web & Software Developer",
+          "jobTitle": "Junior AI Engineer",
           "url": "https://melchior-jorda.online/"
         },
         "inLanguage": "en",

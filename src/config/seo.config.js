@@ -4,8 +4,8 @@
 export const SEO_CONFIG = {
   site: {
     name: 'Melchior JORDA Portfolio',
-    title: 'Melchior JORDA — Junior Web & Software Developer',
-    description: 'Junior Web & Software Developer based in Málaga, Spain. Specialized in Vue.js, JavaScript, C, and modern web technologies. École 42 student.',
+    title: 'Melchior JORDA — Junior AI Engineer',
+    description: 'Junior AI Engineer based in Málaga, Spain. Specialized in Vue.js, JavaScript, C, and modern web technologies. École 42 student.',
     url: 'https://melchior-jorda.online',
     author: 'Melchior JORDA',
     language: 'en',

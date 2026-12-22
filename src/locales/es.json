@@ -1,6 +1,6 @@
 {
   "header": {
-    "job_title": "Desarrollador Full-Stack"
+    "job_title": "Ingeniero de IA junior"
   },
   "nav": {
     "home": "Inicio",
@@ -9,23 +9,18 @@
     "about": "Sobre mí",
     "resume": "CV",
     "contact": "Contacto",
-    "cta": "Presupuesto gratis",
-    "blog": "Blog"
+    "cta": "Contactarme",
+    "blog": "Blog",
+    "services": "Servicios freelance"
   },
   "home": {
-    "title": "Melchior JORDA — Desarrollador Full-Stack",
-    "subtitle": "Desarrollador full-stack: aplicaciones móviles y web en TypeScript, con sólidas bases de sistemas en C/C++ adquiridas en École 42. Creador de NEXUS, un asistente personal con IA autoalojado para Android.",
+    "title": "Melchior JORDA — Ingeniero de IA junior",
+    "subtitle": "Ingeniero de IA junior en Málaga, disponible en enero de 2027. Fiabilidad de LLM: anclaje, verificación de datos, pruebas de inyección de prompts. Estudiante de 42.",
     "see_projects": "Ver proyectos",
     "contact_me": "Contactarme",
     "nasaBadge": {
       "title": "1er puesto · NASA Space Apps Challenge · Málaga 2025",
       "aria": "NASA Space Apps Challenge Málaga 2025 — 1er puesto"
-    },
-    "hero": {
-      "title": "Sitios web para artesanos, restauradores y profesiones liberales",
-      "subtitle": "Creo sitios claros y rápidos que atraen a tus clientes — presupuesto gratuito en 48h.",
-      "ctaPrimary": "Ver mis proyectos",
-      "ctaSecondary": "Presupuesto gratis"
     },
     "offreBlock": {
       "title": "Lo que construyo",
@@ -42,7 +37,11 @@
         "profiles": "Conserjerías · Portfolios · Servicios profesionales"
       },
       "cta": "Presupuesto gratis en 48h"
-    }
+    },
+    "pitch": "Hago fiables las funciones basadas en LLM: respuestas ancladas en datos reales, cada dato citado verificado y pruebas contra la inyección de prompts.",
+    "place": "Málaga, España · Disponible en enero de 2027",
+    "see_cv": "Ver mi CV",
+    "skills": "Competencias"
   },
   "footer": {
     "download_cv": "Descargar CV",
@@ -57,7 +56,7 @@
   "contact": {
     "send_message": "Enviar mensaje",
     "title": "Contactar",
-    "subtitle": "¡Colaboremos! Contáctame vía LinkedIn, correo o teléfono — o usa el formulario de abajo.",
+    "subtitle": "¡Colaboremos! Contáctame vía LinkedIn o correo — o usa el formulario de abajo.",
     "form_title": "Enviar un Mensaje",
     "form": {
       "name": "Nombre",
@@ -76,8 +75,6 @@
     "links": {
       "linkedin": "LinkedIn"
     },
-    "phone": "Teléfono",
-    "phone_hidden": "Haz clic para revelar",
     "email_label": "Correo",
     "email_hidden": "Haz clic para revelar",
     "success_title": "¡Mensaje enviado con éxito!",
@@ -85,7 +82,7 @@
   },
   "projects": {
     "title": "Proyectos",
-    "description": "Explora mi portfolio de proyectos de desarrollo web, desde sitios web profesionales para clientes hasta desafíos técnicos y aplicaciones. Cada proyecto demuestra diferentes habilidades y tecnologías.",
+    "description": "Primero mis proyectos de IA, después los de la Escuela 42, otros proyectos y sitios de clientes.",
     "example_title": "App de ejemplo",
     "example_description": "Demo: una SPA eficiente construida con Vue y Tailwind.",
     "featured": "Proyectos destacados",
@@ -108,8 +105,10 @@
       "applications": "Aplicaciones"
     },
     "filter": {
-      "clients": "Clientes",
-      "projets42": "Proyectos 42"
+      "ai": "IA",
+      "projets42": "Proyectos 42",
+      "other": "Otros",
+      "clients": "Clientes"
     },
     "emptyTab": "Proyectos en preparación — vuelve pronto.",
     "items": {
@@ -151,7 +150,7 @@
       },
       "re-fresh-earth": {
         "title": "Re-Fresh Earth",
-        "description": "Plataforma medioambiental que combate las islas de calor urbanas usando IA y datos satelitales. Proyecto NASA Space Apps con cartografía térmica y panel para urbanistas."
+        "description": "Plataforma contra las islas de calor urbanas con IA y datos satelitales. 1.er premio del NASA Space Apps Challenge Málaga 2025, equipo de cuatro. La demo está desconectada por ahora."
       },
       "get-next-line": {
         "title": "get_next_line",
@@ -211,13 +210,25 @@
       },
       "nexus": {
         "title": "NEXUS",
-        "description": "Asistente personal con IA autoalojado para Android, en alfa. Aplicación React Native offline-first y API Fastify: registro de comidas por foto y por voz, seguimiento del peso y la energía, entrenador de musculación, notas y grafo de conocimiento. Coaching con IA mediante Gemini y Claude, dictado con Whisper autoalojado, integración con Health Connect."
+        "description": "Asistente de IA autoalojado para Android, en alfa: aplicación offline-first y API Fastify. Notas de voz convertidas en tareas, reconocimiento de comidas por foto y coaching con salidas estructuradas y límites de seguridad."
+      },
+      "sentinel": {
+        "title": "Sentinel",
+        "description": "Detecta ataques en logs de servidor y un LLM redacta el informe del incidente. Cada IP, identificador, recuento y marca de tiempo citada se comprueba en la base de datos: un reintento y después rechazo. Incluye un benchmark de modelos locales."
+      },
+      "hallmark": {
+        "title": "Hallmark",
+        "description": "Banco de pruebas utilizable sin conexión que verifica con código las salidas de LLM: tareas descritas en YAML, proveedores intercambiables, ataques y defensas de inyección de prompts y límite de gasto para modelos de pago."
+      },
+      "cpp": {
+        "title": "C++ modules",
+        "description": "Mis módulos de C++ de la Escuela 42 (CPP00 a CPP09) en C++98: desde clases y polimorfismo hasta templates, contenedores STL y algoritmos."
       }
     }
   },
   "about": {
     "title": "Sobre Mí",
-    "intro": "Ayudo a artesanos, restauradores y profesiones liberales a destacar en internet con un sitio web rápido y moderno pensado para sus clientes. Tarifas accesibles, seguimiento personalizado.",
+    "intro": "Ingeniero de IA junior centrado en la fiabilidad de las funciones basadas en LLM: anclar las respuestas en datos reales, verificar cada dato que cita un modelo, probar la resistencia a la inyección de prompts y comparar modelos locales y en la nube. Diseño funciones de IA, dirijo agentes de programación y pruebo lo que producen. Estudiante de la Escuela 42 (C/C++, Unix).",
     "experience_title": "Experiencia Profesional",
     "experience": {
       "game_tester": {
@@ -230,24 +241,6 @@
       }
     },
     "skills_title": "Habilidades Técnicas",
-    "skills": {
-      "frontend": {
-        "title": "Desarrollo Frontend",
-        "description": "Vue.js, React Native (Expo), Angular, TypeScript, JavaScript (ES6+, async/await), HTML5/CSS3, Bootstrap, APIs RESTful"
-      },
-      "backend": {
-        "title": "Backend & Sistemas",
-        "description": "Node.js (Fastify), C, C++ (STL, templates, POO), PHP, Symfony (Doctrine, Twig, Security), integración de APIs de LLM (Gemini, Claude), Threads POSIX, llamadas al sistema Unix"
-      },
-      "tools": {
-        "title": "Herramientas & Bases de Datos",
-        "description": "Git/GitHub, Docker Compose, Claude Code, Valgrind, GDB, Firebase, PostgreSQL (Prisma), Neo4j, Redis, MySQL, Firestore (NoSQL)"
-      },
-      "languages": {
-        "title": "Idiomas",
-        "description": "Francés (Nativo), Inglés (Fluido), Español (Intermedio)"
-      }
-    },
     "education_title": "Educación",
     "education": {
       "school42": {
@@ -259,12 +252,11 @@
         "description": "PHP/Symfony, Angular, Java, MySQL, HTML/CSS. Proyectos: gestión de eventos y plataforma de subastas full-stack."
       }
     },
-    "rates": "Tarifas accesibles · Presupuesto gratuito en 48h",
     "credentials": {
       "title": "Formación y logros",
-      "fortyTwo": "Graduado en École 42 — escuela de programación intensiva por pares (C, C++, algoritmos, Unix).",
+      "fortyTwo": "Estudiante de la Escuela 42 Málaga: Círculo 5, el anterior a Transcendence.",
       "nasa": "1er lugar, NASA Space Apps Challenge, Málaga 2025 — clasificado a nivel nacional.",
-      "nexus": "Creador de NEXUS — un asistente personal con IA autoalojado para Android (React Native + Fastify), en alfa: más de 400 commits, ~120 000 líneas de TypeScript."
+      "nexus": "Creador de NEXUS, un asistente de IA autoalojado para Android (React Native + Fastify), en alfa."
     },
     "additionalServices": {
       "title": "Servicios post-entrega",
@@ -290,24 +282,14 @@
     "viewer_title": "Vista previa del CV de Melchior JORDA",
     "profile": {
       "title": "Perfil",
-      "description": "Desarrollador full-stack que crea aplicaciones móviles y web en TypeScript, con sólidas bases de sistemas en C/C++ adquiridas en École 42. Creador de NEXUS, un asistente personal con IA autoalojado para Android (React Native + Fastify), actualmente en alfa. Con base en Málaga, abierto a oportunidades en Francia y España."
-    },
-    "featured": {
-      "title": "Proyecto Destacado",
-      "nexus": {
-        "title": "NEXUS – Asistente personal con IA autoalojado (Android)",
-        "date": "Jun 2026 – Presente (Alfa) · Proyecto personal",
-        "description": "Aplicación Android offline-first (React Native/Expo, TypeScript) y su API (Node.js/Fastify), desarrolladas con asistencia de IA (Claude Code): registro de comidas por foto y por voz, seguimiento del peso y la energía, entrenador de musculación, notas y grafo de conocimiento.",
-        "points": "Sincronización offline-first: base de datos local WatermelonDB con cola de sincronización hacia un servidor autoalojado (PostgreSQL/Prisma, Neo4j, Redis, Docker Compose). Funciones de IA: reconocimiento de comidas en fotos, dictado por voz (Whisper autoalojado), coaching mediante las APIs de Gemini y Claude con salvaguardas en temas de salud. Integración con Health Connect (entrenamientos, pasos, báscula inteligente) que alimenta un modelo de gasto energético.",
-        "stats": "Localización FR/EN/ES, registro solo por invitación, eliminación de cuenta según el RGPD · 400+ commits · ~120 000 líneas de TypeScript · 90 archivos de tests"
-      }
+      "description": "Ingeniero de IA junior centrado en la fiabilidad de las funciones basadas en LLM: anclar las respuestas en datos reales, verificar cada dato que cita un modelo, probar la resistencia a la inyección de prompts y comparar modelos locales y en la nube. Diseño funciones de IA, dirijo agentes de programación y pruebo lo que producen. Estudiante de la Escuela 42 (C/C++, Unix)."
     },
     "experience": {
       "title": "Experiencia Profesional",
       "lqa_tester": {
-        "title": "Tester LQA – Localsoft, Málaga",
-        "date": "Ene 2025 – Presente",
-        "description": "Pruebas LQA en más de 15 proyectos de localización: errores de traducción, inconsistencias culturales y problemas de visualización. Colaboración con equipos internacionales. Coordinación de equipo (5-6 miembros) durante ausencias gerenciales."
+        "title": "Tester lingüístico (LQA) — Localsoft, Málaga",
+        "date": "Ene. 2025 – actualidad",
+        "description": "Más de 1.000 horas de QA en más de 15 proyectos de localización; coordinación de 5 a 6 testers."
       },
       "nainvert": {
         "title": "Desarrollador Full-Stack – NainVert (E-Commerce)",
@@ -320,34 +302,6 @@
         "description": "Desarrollo de una aplicación de quiz y sitio de gestión de eventos (Node.js, Electron.js, jQuery, MySQL). Gestión autónoma del proyecto de principio a fin, colaboración via Bitbucket y Trello con metodología ágil."
       }
     },
-    "projects": {
-      "title": "Proyectos Técnicos Clave (École 42)",
-      "minishell": {
-        "title": "Minishell – Implementación de Shell Unix",
-        "date": "Jun – Oct 2025",
-        "description": "Shell Unix funcional en C: parsing de comandos, pipes, redirecciones, gestión de procesos (fork/exec) y señales (SIGINT, SIGQUIT)."
-      },
-      "philosophers": {
-        "title": "Philosophers – Programación Concurrente",
-        "date": "Oct – Nov 2025",
-        "description": "Problema de los filósofos comensales con threads POSIX, mutexes y semáforos: prevención de deadlocks y gestión de condiciones de carrera."
-      },
-      "cub3d": {
-        "title": "cub3D – Motor Gráfico 3D por Raycasting",
-        "date": "Nov 2025",
-        "description": "Motor de renderizado 3D en C (estilo Wolfenstein): mapeo de texturas, detección de colisiones, transformaciones matemáticas (~4000 líneas)."
-      },
-      "cpp_modules": {
-        "title": "Módulos POO C++ (CPP00-04)",
-        "date": "Dic 2025 – Ene 2026",
-        "description": "Dominio de fundamentos C++: herencia, polimorfismo, templates, STL, manejo de excepciones y patrones de diseño."
-      },
-      "cpp_advanced": {
-        "title": "Módulos C++ avanzados (CPP05-09)",
-        "date": "Jun – Sep 2026",
-        "description": "C++98 avanzado: excepciones, conversiones de tipos, serialización, templates, contenedores STL, iteradores y algoritmos."
-      }
-    },
     "hackathons": {
       "title": "Hackathons y Competiciones",
       "nasa": {
@@ -356,39 +310,12 @@
         "description": "1er lugar con 'Re-Fresh Earth': herramienta de planificación urbana inteligente usando datos satelitales NASA para monitorear recursos naturales e infraestructuras. En línea: re-fresh.earth"
       }
     },
-    "skills": {
-      "title": "Habilidades Técnicas",
-      "languages_prog": {
-        "title": "Lenguajes de Programación",
-        "description": "TypeScript, JavaScript (ES6+, async/await), C, C++ (STL, templates, POO), PHP, Java"
-      },
-      "web": {
-        "title": "Tecnologías Web",
-        "description": "React Native (Expo), Vue.js, Angular, Node.js (Fastify), Symfony (Doctrine, Twig, Security), HTML5, CSS3, APIs RESTful · IA: integración de LLM (Gemini, Claude), prompt engineering, salidas JSON estructuradas"
-      },
-      "databases": {
-        "title": "Bases de Datos",
-        "description": "PostgreSQL (Prisma), Neo4j, Redis, WatermelonDB (offline-first), Firestore (NoSQL), MySQL"
-      },
-      "systems": {
-        "title": "Programación de Sistemas",
-        "description": "Threads POSIX, sincronización mutex, gestión de procesos, llamadas al sistema Unix, gestión de memoria"
-      },
-      "tools": {
-        "title": "Herramientas de Desarrollo",
-        "description": "Git, GitHub, Docker Compose, Claude Code, Gradle (builds de Android), Tailscale, Valgrind, GDB, Firebase, Bitbucket, Trello, Figma"
-      },
-      "languages": {
-        "title": "Idiomas",
-        "description": "Francés (Nativo), Inglés (Fluido), Español (Intermedio)"
-      }
-    },
     "education": {
-      "title": "Educación",
+      "title": "Formación y premio",
       "school42": {
-        "title": "École 42 Málaga – Ingeniería de Software (Círculo 4)",
+        "title": "Escuela 42 Málaga",
         "date": "Sep 2024 – Presente",
-        "description": "Currículo intensivo peer-to-peer: sistemas C/C++, algoritmos, Unix, gráficos 3D, programación concurrente y de red."
+        "description": "Tronco común, fase avanzada (2024 – actualidad)"
       },
       "eni": {
         "title": "ENI School – Título Desarrollador Web y Móvil",
@@ -399,6 +326,63 @@
     "hobbies": {
       "title": "Pasatiempos",
       "description": "Apasionado por el beach-volley, viajes (Asia, Oceanía, Europa) y videojuegos, especialmente juegos de gestión y desarrollo con Unreal Engine."
+    },
+    "ai_skills": {
+      "title": "Competencias en IA",
+      "items": [
+        {
+          "label": "Fiabilidad y evaluación:",
+          "text": "anclaje (grounding), salidas estructuradas, verificación de datos contra la base, reintento y rechazo, LLM como juez, pruebas de inyección de prompts"
+        },
+        {
+          "label": "Modelos y herramientas:",
+          "text": "Ollama, APIs de Claude y Gemini, Whisper autoalojado, flujos multiagente con Claude Code, configuración de servidores MCP, método BMAD"
+        }
+      ]
+    },
+    "ai_projects": {
+      "title": "Proyectos de IA",
+      "items": [
+        {
+          "name": "Sentinel — Informes de incidentes verificados",
+          "date": "Dic. 2026",
+          "points": [
+            "Un LLM redacta informes sobre los ataques detectados en logs de servidor; cada IP, identificador y recuento citado se comprueba en la base de datos; si falla, un reintento y después rechazo.",
+            "Las pruebas incluyen inyecciones de prompt en los campos de los logs; un benchmark compara modelos locales (Ollama) en datos inventados y resistencia a la inyección, puntuado por un LLM juez.",
+            "Desarrollado con Claude Code; mi papel: diseño, escenarios de prueba y comprobación de resultados."
+          ]
+        },
+        {
+          "name": "NEXUS — Asistente de IA autoalojado (Android, alfa)",
+          "date": "Jun. 2026 – actualidad",
+          "points": [
+            "Un LLM convierte las notas de voz en tareas; reconocimiento de comidas por foto; coaching con salidas JSON y límites de seguridad en salud.",
+            "Corregido un fallo de anclaje: las notas sin conexión, fechadas al llegar al servidor, hacían que el modelo programara «mañana» con un día de retraso.",
+            "Flujo multiagente (revisión Opus, implementación Sonnet, build Haiku): 4 funciones en una sesión, 826/827 pruebas de API superadas en ese momento (la suite tiene hoy 1094); entre un 27 y un 53 % menos de tokens que con un solo agente (estimación simulada)."
+          ]
+        }
+      ]
+    },
+    "stack": {
+      "title": "Stack técnico",
+      "items": [
+        {
+          "label": "Dominio:",
+          "text": "C, C++, Git, línea de comandos de Linux"
+        },
+        {
+          "label": "Conocimientos prácticos:",
+          "text": "Java, JavaScript, HTML/CSS, PHP/Symfony, MySQL"
+        },
+        {
+          "label": "Principiante, usado en mis proyectos de IA:",
+          "text": "Python, Django, PostgreSQL, Redis, Docker Compose"
+        }
+      ]
+    },
+    "languages": {
+      "title": "Idiomas",
+      "text": "Francés (nativo) · Inglés (fluido) · Español (intermedio)"
     }
   },
   "contact_page": {
@@ -419,7 +403,11 @@
     "pageTitle": "Proyectos École 42",
     "pageSubtitle": "Descubre los proyectos técnicos realizados en École 42 Málaga.",
     "schoolTitle": "¿Qué es la École 42?",
-    "schoolExplanation": "École 42 es una escuela de ingeniería de software sin clases ni profesores — los proyectos son validados por pares. Estoy en el antiguo currículo, centrado en sistemas C/C++, algoritmia, Unix, redes y programación gráfica, y actualmente estoy en el Círculo 4.",
+    "schoolExplanation": "La Escuela 42 es una formación en ingeniería de software sin clases magistrales ni profesores: los proyectos se evalúan entre pares. Sigo el antiguo plan de estudios (sistemas en C/C++, algoritmos, Unix, redes, gráficos) y estoy en el Círculo 5, el anterior a Transcendence.",
     "videoUnavailable": "Vídeo no disponible"
+  },
+  "services": {
+    "title": "Servicios freelance",
+    "rates": "Tarifas accesibles · Presupuesto gratuito en 48h"
   }
 }

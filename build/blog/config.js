@@ -22,7 +22,7 @@ export const RESERVED_SLUGS = ['page', 'tags', 'rss', 'rss.xml', ...TYPES]
 export const UI = {
   fr: {
     locale: 'fr_FR',
-    jobTitle: 'Développeur Full-Stack',
+    jobTitle: 'Ingénieur IA junior',
     dateLocale: 'fr-FR',
     blogTitle: 'Blog',
     blogPageTitle: 'Blog — veille technique',
@@ -71,7 +71,7 @@ export const UI = {
   },
   en: {
     locale: 'en_US',
-    jobTitle: 'Full-Stack Developer',
+    jobTitle: 'Junior AI Engineer',
     dateLocale: 'en-GB',
     blogTitle: 'Blog',
     blogPageTitle: 'Blog — tech watch',
@@ -128,5 +128,6 @@ export const STATIC_PAGES = [
   { path: '/resume', lastmod: '2025-10-08', changefreq: 'monthly', priority: '0.9' },
   { path: '/contact', lastmod: '2025-10-08', changefreq: 'monthly', priority: '0.8' },
   { path: '/projects', lastmod: '2025-10-08', changefreq: 'weekly', priority: '0.85' },
+  { path: '/services', lastmod: '2026-12-22', changefreq: 'monthly', priority: '0.4' },
   { path: '/42', lastmod: '2026-03-15', changefreq: 'monthly', priority: '0.85' }
 ]

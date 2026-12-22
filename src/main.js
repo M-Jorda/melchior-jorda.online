@@ -11,8 +11,9 @@ const routes = [
   { path: '/about', component: () => import('./pages/About.vue'), meta: { titleKey: 'about.title' } },
   { path: '/resume', component: () => import('./pages/Resume.vue'), meta: { titleKey: 'resume.title' } },
   { path: '/contact', component: () => import('./pages/Contact.vue'), meta: { titleKey: 'contact.title' } },
+  { path: '/services', component: () => import('./pages/Services.vue'), meta: { titleKey: 'services.title' } },
   { path: '/42', component: () => import('./pages/FortyTwo.vue'), meta: { titleKey: 'fortyTwo.pageTitle' } },
-  { path: '/:pathMatch(.*)*', component: () => import('./pages/NotFound.vue'), meta: { titleKey: 'nav.not_found' } }
+  { path: '/:pathMatch(.*)*', component: () => import('./pages/NotFound.vue'), meta: { titleKey: 'notfound.title' } }
 ]
 
 const router = createRouter({ history: createWebHistory(), routes })
@@ -23,10 +24,6 @@ router.afterEach((to) => {
     ? i18n.global.t(key)
     : (to.meta && to.meta.title) || ''
   document.title = `${title} · Melchior JORDA`
-  // GA4 pageview tracking
-  if (typeof gtag !== 'undefined' && import.meta.env.VITE_GA_ID) {
-    gtag('event', 'page_view', { page_path: to.fullPath })
-  }
 })
 
 createApp(App).use(router).use(i18n).mount('#app')
