@@ -151,7 +151,7 @@
       },
       "re-fresh-earth": {
         "title": "Re-Fresh Earth",
-        "description": "Urban heat island platform using AI and satellite data. 1st prize, NASA Space Apps Challenge Málaga 2025, team of four. The demo is currently offline."
+        "description": "Urban heat island platform using AI and satellite data. 1st prize, NASA Space Apps Challenge Málaga 2025, team of four. The demo shows the proof of concept: the cooling effect is an approximation."
       },
       "get-next-line": {
         "title": "get_next_line",
@@ -308,7 +308,7 @@
       "nasa": {
         "title": "1st Prize – NASA Space Apps Challenge Málaga 2025",
         "date": "Oct 2025",
-        "description": "1st place with 'Re-Fresh Earth': smart urban planning tool using NASA satellite data to monitor natural resources and infrastructure. Live: re-fresh.earth"
+        "description": "1st place with 'Re-Fresh Earth': smart urban planning tool using NASA satellite data to monitor natural resources and infrastructure. Live: melchior-refresh.web.app"
       }
     },
     "education": {
