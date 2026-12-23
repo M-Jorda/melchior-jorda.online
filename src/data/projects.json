@@ -151,10 +151,10 @@
   {
     "id": "re-fresh-earth",
     "title": "Re-Fresh Earth",
-    "description": "Environmental platform fighting urban heat islands using AI and satellite data. NASA Space Apps Challenge project featuring predictive machine learning, real-time thermal mapping with Landsat/Sentinel-2/MODIS, and intuitive dashboard for urban planners. Case study: Málaga.",
+    "description": "Urban heat island proof of concept built on satellite data, NASA Space Apps Challenge. 3D simulator of Málaga with monthly Landsat temperature grids. The machine-learning model is designed but not built.",
     "technologies": [
-      "AI",
-      "Machine Learning",
+      "Next.js",
+      "Three.js",
       "Satellite Data",
       "Environmental Tech"
     ],

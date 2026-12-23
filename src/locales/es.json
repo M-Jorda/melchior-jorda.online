@@ -151,7 +151,7 @@
       },
       "re-fresh-earth": {
         "title": "Re-Fresh Earth",
-        "description": "Plataforma contra las islas de calor urbanas con IA y datos satelitales. 1.er premio del NASA Space Apps Challenge Málaga 2025, equipo de cuatro. La demo muestra la prueba de concepto: el efecto de enfriamiento es una aproximación."
+        "description": "Plataforma contra las islas de calor urbanas basada en datos satelitales, con un modelo de machine learning diseñado pero no construido. 1.er premio del NASA Space Apps Challenge Málaga 2025, equipo de cuatro. La demo muestra la prueba de concepto: el efecto de enfriamiento es una aproximación."
       },
       "get-next-line": {
         "title": "get_next_line",

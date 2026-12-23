@@ -16,7 +16,7 @@
         ></div>
 
         <!-- Modal panel -->
-        <div class="relative bg-white dark:bg-slate-800 rounded-xl shadow-2xl max-w-lg w-full max-h-[90vh] overflow-y-auto p-6 z-10">
+        <div ref="panel" tabindex="-1" class="relative bg-white dark:bg-slate-800 rounded-xl shadow-2xl max-w-lg w-full max-h-[90vh] overflow-y-auto p-6 z-10">
           <!-- Close button -->
           <button
             @click="$emit('close')"
@@ -142,8 +142,8 @@ export default {
       if (val) {
         document.body.style.overflow = 'hidden'
         this.$nextTick(() => {
-          const panel = this.$el?.querySelector('[role="dialog"] > div:last-child')
-          if (panel) panel.focus()
+          // Le Teleport place la fiche hors de $el : on passe par la ref
+          this.$refs.panel?.focus()
         })
       } else {
         document.body.style.overflow = ''
