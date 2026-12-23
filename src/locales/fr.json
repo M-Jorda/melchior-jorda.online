@@ -151,7 +151,7 @@
       },
       "re-fresh-earth": {
         "title": "Re-Fresh Earth",
-        "description": "Plateforme contre les îlots de chaleur urbains, avec IA et données satellites. 1er prix du NASA Space Apps Challenge Málaga 2025, équipe de quatre. La démo est actuellement hors ligne."
+        "description": "Plateforme contre les îlots de chaleur urbains, avec IA et données satellites. 1er prix du NASA Space Apps Challenge Málaga 2025, équipe de quatre. La démo présente la preuve de concept : le refroidissement y est une approximation."
       },
       "get-next-line": {
         "title": "get_next_line",
@@ -308,7 +308,7 @@
       "nasa": {
         "title": "1er Prix – NASA Space Apps Challenge Málaga 2025",
         "date": "Oct 2025",
-        "description": "1re place avec 'Re-Fresh Earth' : outil de planification urbaine intelligente utilisant les données satellite NASA pour surveiller ressources naturelles et infrastructures. En ligne : re-fresh.earth"
+        "description": "1re place avec 'Re-Fresh Earth' : outil de planification urbaine intelligente utilisant les données satellite NASA pour surveiller ressources naturelles et infrastructures. En ligne : melchior-refresh.web.app"
       }
     },
     "education": {
