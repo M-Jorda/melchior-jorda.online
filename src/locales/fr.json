@@ -151,7 +151,7 @@
       },
       "re-fresh-earth": {
         "title": "Re-Fresh Earth",
-        "description": "Plateforme contre les îlots de chaleur urbains, avec IA et données satellites. 1er prix du NASA Space Apps Challenge Málaga 2025, équipe de quatre. La démo présente la preuve de concept : le refroidissement y est une approximation."
+        "description": "Plateforme contre les îlots de chaleur urbains, fondée sur des données satellites, avec un modèle de machine learning conçu mais non construit. 1er prix du NASA Space Apps Challenge Málaga 2025, équipe de quatre. La démo présente la preuve de concept : le refroidissement y est une approximation."
       },
       "get-next-line": {
         "title": "get_next_line",

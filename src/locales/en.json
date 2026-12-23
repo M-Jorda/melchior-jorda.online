@@ -151,7 +151,7 @@
       },
       "re-fresh-earth": {
         "title": "Re-Fresh Earth",
-        "description": "Urban heat island platform using AI and satellite data. 1st prize, NASA Space Apps Challenge Málaga 2025, team of four. The demo shows the proof of concept: the cooling effect is an approximation."
+        "description": "Urban heat island platform built on satellite data, with a machine-learning model designed but not built. 1st prize, NASA Space Apps Challenge Málaga 2025, team of four. The demo shows the proof of concept: the cooling effect is an approximation."
       },
       "get-next-line": {
         "title": "get_next_line",
