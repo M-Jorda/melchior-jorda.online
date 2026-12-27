@@ -145,9 +145,9 @@
       },
       "le-nain-vert": {
         "title": "Le Nain Vert",
-        "description": "Plataforma de e-commerce streetwear psicodélico con inventario en tiempo real, pasarela de pago segura y panel de administración por roles.",
+        "description": "Tienda de streetwear psicodélico: catálogo, carrito, pago Stripe del lado del servidor, stock y panel de administración.",
         "clientContext": "Marca de streetwear con identidad audaz que busca una plataforma de e-commerce completa con gestión de inventario y panel de control.",
-        "result": "Plataforma full-stack Vue.js + Firebase con inventario en tiempo real, pago seguro y panel de administración por roles — en desarrollo."
+        "result": "Proyecto detenido antes de su lanzamiento, pago nunca probado con una tarjeta real. La demo usa datos ficticios, administración de solo lectura y se detiene antes del pago."
       },
       "re-fresh-earth": {
         "title": "Re-Fresh Earth",
