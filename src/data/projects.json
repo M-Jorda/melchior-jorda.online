@@ -297,7 +297,7 @@
     ],
     "category": "client",
     "sector": "E-commerce / Mode",
-    "status": "in-progress",
-    "featured": false
+    "featured": false,
+    "live": "https://melchior-nainvert.web.app/designs"
   }
 ]

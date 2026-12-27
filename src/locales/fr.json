@@ -145,9 +145,9 @@
       },
       "le-nain-vert": {
         "title": "Le Nain Vert",
-        "description": "Plateforme e-commerce streetwear psychédélique avec inventaire temps réel, paiement sécurisé et tableau de bord admin par rôles.",
+        "description": "Boutique e-commerce streetwear psychédélique : catalogue, panier, paiement Stripe côté serveur, stock et tableau de bord d’administration.",
         "clientContext": "Marque streetwear à identité forte cherchant une plateforme e-commerce complète avec gestion des stocks et panneau d'administration.",
-        "result": "Plateforme full-stack Vue.js + Firebase avec inventaire temps réel, paiement sécurisé et tableau de bord admin par rôles — en cours de développement."
+        "result": "Projet arrêté avant la mise en ligne, paiement non testé en réel. La démo utilise des données fictives, une administration en lecture seule et s’arrête avant le paiement."
       },
       "re-fresh-earth": {
         "title": "Re-Fresh Earth",
